@@ -23,6 +23,28 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="pcsx2_system_memory" type="string" label="30320" help="30321">
+					<level>0</level>
+					<default>32MB</default>
+					<constraints>
+						<options>
+							<option>32MB</option>
+							<option>128MB + 8MB IOP (TOOL)</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_hle_emulation" type="string" label="30322" help="30323">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30229">disabled</option>
+							<option label="30324">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="pcsx2_fastboot" type="string" label="30237" help="30007">
 					<level>0</level>
 					<default>enabled</default>
@@ -259,13 +281,14 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="pcsx2_nointerlacing_hint" type="string" label="30255" help="30058">
+				<setting id="pcsx2_display_output_hint" type="string" label="30325" help="30326">
 					<level>0</level>
-					<default>enabled</default>
+					<default>Progressive (VESA)</default>
 					<constraints>
 						<options>
-							<option label="305">enabled</option>
-							<option label="13106">disabled</option>
+							<option>Stock</option>
+							<option>Progressive (Cable)</option>
+							<option>Progressive (VESA)</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
@@ -1120,6 +1143,20 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="pcsx2_analog_combo1" type="string" label="30327" help="30328">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30329">L1 + R1 + Select</option>
+							<option label="30330">L1 + R1 + Start</option>
+							<option label="30331">L1 + R1 + L3 + R3</option>
+							<option label="30332">L3 + R3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="pcsx2_analog_mode1" type="string" label="30311" help="30168">
 					<level>0</level>
 					<default>disabled</default>
@@ -1437,6 +1474,20 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="pcsx2_analog_combo2" type="string" label="30333" help="30328">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30329">L1 + R1 + Select</option>
+							<option label="30330">L1 + R1 + Start</option>
+							<option label="30331">L1 + R1 + L3 + R3</option>
+							<option label="30332">L3 + R3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="pcsx2_analog_mode2" type="string" label="30318" help="30168">
 					<level>0</level>
 					<default>disabled</default>
@@ -1474,6 +1525,135 @@
 							<option label="30187">90%</option>
 							<option label="30188">95%</option>
 							<option label="30189">100%</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="patch_manager" label="30334" help="30335">
+			<group id="1">
+				<setting id="pcsx2_patch_rr5_fps_unlock" type="string" label="30336" help="30337">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30338">disabled</option>
+							<option label="30339">60</option>
+							<option label="30340">90</option>
+							<option label="30341">120</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_rr5_graphics" type="string" label="30342" help="30343">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_rr5_interlaced_output" type="string" label="30344" help="30345">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30346">auto</option>
+							<option label="30347">enabled</option>
+							<option label="30338">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_rr5_widescreen" type="string" label="30348" help="30349">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30346">auto</option>
+							<option label="30338">disabled</option>
+							<option label="30350">16:9</option>
+							<option label="30351">16:10</option>
+							<option label="30352">21:9</option>
+							<option label="30353">32:9</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_widescreen" type="string" label="30348" help="30354">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30338">disabled</option>
+							<option label="30346">auto</option>
+							<option label="30350">16:9</option>
+							<option label="30351">16:10</option>
+							<option label="30353">32:9</option>
+							<option label="30352">21:9</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_fps_unlock" type="string" label="30336" help="30355">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30338">disabled</option>
+							<option label="30339">60</option>
+							<option label="30340">90</option>
+							<option label="30341">120</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_display_enhancements" type="string" label="30356" help="30357">
+					<level>0</level>
+					<default>AUTO</default>
+					<constraints>
+						<options>
+							<option label="16316">AUTO</option>
+							<option label="30358">AUTO (MAX)</option>
+							<option label="30359">AUTO (MAX FX)</option>
+							<option label="351">OFF</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_expansion_ram" type="string" label="30360" help="30361">
+					<level>0</level>
+					<default>Auto</default>
+					<constraints>
+						<options>
+							<option label="16316">Auto</option>
+							<option label="351">Off</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_fast_io" type="string" label="30362" help="30363">
+					<level>0</level>
+					<default>Auto</default>
+					<constraints>
+						<options>
+							<option label="16316">Auto</option>
+							<option label="351">OFF</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="pcsx2_patch_ttt_renderer_optimizations" type="string" label="30364" help="30365">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />

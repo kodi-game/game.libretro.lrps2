@@ -162,10 +162,6 @@ msgctxt "#30056"
 msgid "Unsynchronized"
 msgstr ""
 
-msgctxt "#30058"
-msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
-msgstr ""
-
 msgctxt "#30061"
 msgid "Trilinear (PS2)"
 msgstr ""
@@ -658,10 +654,6 @@ msgctxt "#30254"
 msgid "Deinterlacing"
 msgstr ""
 
-msgctxt "#30255"
-msgid "No Interlacing Hint (Restart)"
-msgstr ""
-
 msgctxt "#30256"
 msgid "Disable Interlace Offset"
 msgstr ""
@@ -917,6 +909,14 @@ msgstr ""
 msgctxt "#30319"
 msgid "Port 2 > Rumble"
 msgstr ""
+
+#~ msgctxt "#30058"
+#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
+#~ msgstr ""
+
+#~ msgctxt "#30255"
+#~ msgid "No Interlacing Hint (Restart)"
+#~ msgstr ""
 
 #~ msgctxt "#30036"
 #~ msgid "Feedback higher resolution textures. May help high-res scanout image quality. Highly experimental and may cause rendering glitches."

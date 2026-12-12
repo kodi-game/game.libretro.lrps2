@@ -162,10 +162,6 @@ msgctxt "#30056"
 msgid "Unsynchronized"
 msgstr "Non sincronizzato"
 
-msgctxt "#30058"
-msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
-msgstr "Se abilitata, cerca nel database interno se esiste una patch per il gioco che trasforma l'immagine in un segnale video non interlacciato, a fotogramma intero o a scansione progressiva, e/o una combinazione di quanto sopra. L'immagine sarà più stabile e il deinterlacciamento potrà essere disattivato."
-
 msgctxt "#30061"
 msgid "Trilinear (PS2)"
 msgstr "Trilineare (PS2)"
@@ -658,10 +654,6 @@ msgctxt "#30254"
 msgid "Deinterlacing"
 msgstr "Deinterlacciamento"
 
-msgctxt "#30255"
-msgid "No Interlacing Hint (Restart)"
-msgstr "Suggerimento senza interlacciamento (riavvio richiesto)"
-
 msgctxt "#30256"
 msgid "Disable Interlace Offset"
 msgstr "Disabilita l'offset dell'interlacciamento"
@@ -917,6 +909,14 @@ msgstr "Porta 2 > Avvia in modalità analogica"
 msgctxt "#30319"
 msgid "Port 2 > Rumble"
 msgstr "Porta 2 > Vibrazione"
+
+#~ msgctxt "#30058"
+#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
+#~ msgstr "Se abilitata, cerca nel database interno se esiste una patch per il gioco che trasforma l'immagine in un segnale video non interlacciato, a fotogramma intero o a scansione progressiva, e/o una combinazione di quanto sopra. L'immagine sarà più stabile e il deinterlacciamento potrà essere disattivato."
+
+#~ msgctxt "#30255"
+#~ msgid "No Interlacing Hint (Restart)"
+#~ msgstr "Suggerimento senza interlacciamento (riavvio richiesto)"
 
 #~ msgctxt "#30036"
 #~ msgid "Feedback higher resolution textures. May help high-res scanout image quality. Highly experimental and may cause rendering glitches."

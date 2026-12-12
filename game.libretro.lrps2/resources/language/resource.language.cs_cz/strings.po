@@ -162,10 +162,6 @@ msgctxt "#30056"
 msgid "Unsynchronized"
 msgstr "Nesynchronizovaný"
 
-msgctxt "#30058"
-msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
-msgstr "Při povolení vyhledá v interní databázi dostupný patch, který převede obraz hry na neprokládaný, celosnímkový nebo progresivně řádkovaný videosignál, případně na kombinaci uvedených možností. Obraz bude stabilnější a odstranění prokládání bude možné vypnout."
-
 msgctxt "#30061"
 msgid "Trilinear (PS2)"
 msgstr "Trilineární (PS2)"
@@ -658,10 +654,6 @@ msgctxt "#30254"
 msgid "Deinterlacing"
 msgstr "Odstranění prokládání"
 
-msgctxt "#30255"
-msgid "No Interlacing Hint (Restart)"
-msgstr "Pokyn pro neprokládaný obraz (vyžaduje restart)"
-
 msgctxt "#30256"
 msgid "Disable Interlace Offset"
 msgstr "Zakázat posun prokládání"
@@ -917,6 +909,14 @@ msgstr "Port 2 > Spouštět v analogovém režimu"
 msgctxt "#30319"
 msgid "Port 2 > Rumble"
 msgstr "Port 2 > Vibrace"
+
+#~ msgctxt "#30058"
+#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
+#~ msgstr "Při povolení vyhledá v interní databázi dostupný patch, který převede obraz hry na neprokládaný, celosnímkový nebo progresivně řádkovaný videosignál, případně na kombinaci uvedených možností. Obraz bude stabilnější a odstranění prokládání bude možné vypnout."
+
+#~ msgctxt "#30255"
+#~ msgid "No Interlacing Hint (Restart)"
+#~ msgstr "Pokyn pro neprokládaný obraz (vyžaduje restart)"
 
 #~ msgctxt "#30005"
 #~ msgid "System > BIOS"

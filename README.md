@@ -6,7 +6,7 @@ LRPS2 is a hard fork of PCSX2 that targets only Libretro specifically.
 
 ### License
 
-GPLv3
+GPL-3.0-or-later
 
 ### Icon
 

@@ -162,10 +162,6 @@ msgctxt "#30056"
 msgid "Unsynchronized"
 msgstr "Без синхронизации"
 
-msgctxt "#30058"
-msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
-msgstr "Если включено, будет искать во внутренней базе данных патч для игры, чтобы преобразовать изображение в нечересстрочный, полнокадровый или прогрессивный видеосигнал, и/или комбинацию всего вышеперечисленного. Изображение будет более стабильным, а устранение чересстрочности можно отключить."
-
 msgctxt "#30061"
 msgid "Trilinear (PS2)"
 msgstr "Трилинейная (PS2)"
@@ -658,10 +654,6 @@ msgctxt "#30254"
 msgid "Deinterlacing"
 msgstr "Устранение чересстрочности"
 
-msgctxt "#30255"
-msgid "No Interlacing Hint (Restart)"
-msgstr "Подсказка об отсутствии чересстрочности (перезапуск)"
-
 msgctxt "#30256"
 msgid "Disable Interlace Offset"
 msgstr "Отключить смещение чересстрочности"
@@ -917,6 +909,14 @@ msgstr "Порт 2 > Запуск в аналоговом режиме"
 msgctxt "#30319"
 msgid "Port 2 > Rumble"
 msgstr "Порт 2 > Вибрация"
+
+#~ msgctxt "#30058"
+#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
+#~ msgstr "Если включено, будет искать во внутренней базе данных патч для игры, чтобы преобразовать изображение в нечересстрочный, полнокадровый или прогрессивный видеосигнал, и/или комбинацию всего вышеперечисленного. Изображение будет более стабильным, а устранение чересстрочности можно отключить."
+
+#~ msgctxt "#30255"
+#~ msgid "No Interlacing Hint (Restart)"
+#~ msgstr "Подсказка об отсутствии чересстрочности (перезапуск)"
 
 #~ msgctxt "#30005"
 #~ msgid "System > BIOS"

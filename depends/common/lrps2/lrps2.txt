@@ -1,1 +1,1 @@
-lrps2 https://github.com/libretro/ps2/archive/03f12e66b58fba32d40f8bb8d3069b603e0551b5.tar.gz
+lrps2 https://github.com/libretro/ps2/archive/e5af7a9ef48f3210acba3d882f45937a00780eac.tar.gz
