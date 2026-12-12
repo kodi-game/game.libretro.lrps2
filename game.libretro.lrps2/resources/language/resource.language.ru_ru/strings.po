@@ -910,13 +910,189 @@ msgctxt "#30319"
 msgid "Port 2 > Rumble"
 msgstr "Порт 2 > Вибрация"
 
-#~ msgctxt "#30058"
-#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
-#~ msgstr "Если включено, будет искать во внутренней базе данных патч для игры, чтобы преобразовать изображение в нечересстрочный, полнокадровый или прогрессивный видеосигнал, и/или комбинацию всего вышеперечисленного. Изображение будет более стабильным, а устранение чересстрочности можно отключить."
+msgctxt "#30320"
+msgid "System Memory"
+msgstr ""
 
-#~ msgctxt "#30255"
-#~ msgid "No Interlacing Hint (Restart)"
-#~ msgstr "Подсказка об отсутствии чересстрочности (перезапуск)"
+msgctxt "#30321"
+msgid "Select system memory size. TOOL mode provides 128MB EE RAM and 8MB IOP RAM. Restart content to apply changes."
+msgstr ""
+
+msgctxt "#30322"
+msgid "HLE Emulation"
+msgstr ""
+
+msgctxt "#30323"
+msgid "Experimental host implementations of supported IOP module functions. Matches module versions and implementations; unsupported calls automatically use normal low-level emulation. Applies to all games and memory sizes. Restart content to apply changes."
+msgstr ""
+
+msgctxt "#30324"
+msgid "On"
+msgstr ""
+
+msgctxt "#30325"
+msgid "Display Output Hint (Restart)"
+msgstr ""
+
+msgctxt "#30326"
+msgid "Requests original output, cable progressive scan or VESA output where supported by the game patch. Tekken Display Enhancements AUTO follows this selection. Other game patches use their supported non-interlaced mode. Restart content to apply changes."
+msgstr ""
+
+msgctxt "#30327"
+msgid "Port 1 > Analog Button Combo"
+msgstr ""
+
+msgctxt "#30328"
+msgid "Pressing these buttons together presses the controller's ANALOG button, switching between digital and analog. For games that turn analog off at boot (e.g. Ridge Racer V) and then wait for the ANALOG button. Games that lock the controller mode are unaffected."
+msgstr ""
+
+msgctxt "#30329"
+msgid "L1 + R1 + Select"
+msgstr ""
+
+msgctxt "#30330"
+msgid "L1 + R1 + Start"
+msgstr ""
+
+msgctxt "#30331"
+msgid "L1 + R1 + L3 + R3"
+msgstr ""
+
+msgctxt "#30332"
+msgid "L3 + R3"
+msgstr ""
+
+msgctxt "#30333"
+msgid "Port 2 > Analog Button Combo"
+msgstr ""
+
+msgctxt "#30334"
+msgid "Patch Manager"
+msgstr ""
+
+msgctxt "#30335"
+msgid "Built-in enhancement patches for the running game."
+msgstr ""
+
+msgctxt "#30336"
+msgid "FPS Unlock"
+msgstr ""
+
+msgctxt "#30337"
+msgid "Runs the emulated display, and the race with it, at the chosen rate. The game's speed, its input cadence and what it times in frames stay as they are at its own 60. '60' is an exact 60 Hz display in place of the console's 59.94. At 90 and 120 the race and its replay run a tick for every picture and the EE Cycle Rate is raised to 180% and 300% where it is set lower; menus, loading and the attract demo keep their 60. Restart content to take effect."
+msgstr ""
+
+msgctxt "#30338"
+msgid "OFF"
+msgstr ""
+
+msgctxt "#30339"
+msgid "60fps"
+msgstr ""
+
+msgctxt "#30340"
+msgid "90fps"
+msgstr ""
+
+msgctxt "#30341"
+msgid "120fps"
+msgstr ""
+
+msgctxt "#30342"
+msgid "Graphics Enhancements"
+msgstr ""
+
+msgctxt "#30343"
+msgid "Cars keep their detailed models four times as far and are drawn to twice the distance, and the course is drawn up to sixteen sections further ahead, so distant buildings appear sooner. Costs host performance. Restart content to take effect."
+msgstr ""
+
+msgctxt "#30344"
+msgid "Interlaced Output (Restart)"
+msgstr ""
+
+msgctxt "#30345"
+msgid "Off, the game shows the same 224 lines every vertical blank instead of two half-line-shifted fields, so the picture is stable and needs no deinterlacing; upscaling and super sampling then add the lines in between. With paraLLEl-GS super sampling, or a hardware renderer above native resolution, that takes in text and the HUD, which the game draws across two fields; otherwise the menus keep their two fields for it. Auto follows 'No Interlacing Hint'."
+msgstr ""
+
+msgctxt "#30346"
+msgid "Auto"
+msgstr ""
+
+msgctxt "#30347"
+msgid "ON"
+msgstr ""
+
+msgctxt "#30348"
+msgid "Widescreen (Restart)"
+msgstr ""
+
+msgctxt "#30349"
+msgid "The game's cameras show a wider view at the chosen aspect instead of a stretched 4:3 one; the intro fills the screen by its height, the race's HUD keeps its shape at the screen's edges, and the menus' text is stretched. Auto follows 'Widescreen hint'."
+msgstr ""
+
+msgctxt "#30350"
+msgid "16:9"
+msgstr ""
+
+msgctxt "#30351"
+msgid "16:10"
+msgstr ""
+
+msgctxt "#30352"
+msgid "21:9"
+msgstr ""
+
+msgctxt "#30353"
+msgid "32:9"
+msgstr ""
+
+msgctxt "#30354"
+msgid "Widens the 3D camera view while preserving vertical field of view. Supports the verified USA, European, Japanese and Korean executable revisions. HUD, menus and movies retain their original layout and stretch with the output aspect. Auto follows 'Widescreen hint'. Restart content to apply changes."
+msgstr ""
+
+msgctxt "#30355"
+msgid "Runs the emulated display at the chosen rate. The fight is stepped sixty times a second at every rate, so its speed, its frame data and its input timing stay as the game has them. '60' is an exact 60 Hz display in place of the console's 59.94. At 90 and 120 combat pictures between two steps interpolate fighter joint rotations and positions while preserving the joint hierarchy; other scene data uses guarded interpolation. A picture shows the fight up to one step behind, and the EE Cycle Rate is raised to 300% where it is set lower. Restart content to take effect."
+msgstr ""
+
+msgctxt "#30356"
+msgid "Display Enhancements"
+msgstr ""
+
+msgctxt "#30357"
+msgid "AUTO follows Display Output Hint at content load: Stock retains original output, Progressive (Cable) selects DTV 480p, and Progressive (VESA) selects VESA 640x480. Cable renders 720x480; VESA renders 640x480. Both use 8MB GS memory. AUTO (MAX) also increases depth precision; AUTO (MAX FX) adds 512x512 shadows. OFF retains the original display. Supports both verified USA revisions and both European revisions with Vulkan and paraLLEl-GS. Restart content to apply changes. Save states require the same display mode."
+msgstr ""
+
+msgctxt "#30358"
+msgid "AUTO (MAX)"
+msgstr ""
+
+msgctxt "#30359"
+msgid "AUTO (MAX FX)"
+msgstr ""
+
+msgctxt "#30360"
+msgid "Expansion RAM Enhancements"
+msgstr ""
+
+msgctxt "#30361"
+msgid "Auto uses a 64MB cache of fighter, stage and other EE-loaded data sectors in expanded EE RAM when System Memory is 128MB + 8MB IOP (TOOL). Sectors read before can be served without optical seeks; first reads keep the normal drive path. Supports verified USA, European, Japanese v3 and Korean executables. Restart content to apply changes. Save states require the same expansion setting."
+msgstr ""
+
+msgctxt "#30362"
+msgid "Fast I/O"
+msgstr ""
+
+msgctxt "#30363"
+msgid "Auto follows Fast CD/DVD Access and increases large file-read blocks from 256KB to 288KB. With TOOL memory and Expansion RAM Enhancements active, supported IOP modules can use dedicated 512KB file buffers. Audio-stream buffering is unchanged. Supports verified USA, European and Japanese v3 executables. Restart content to apply changes."
+msgstr ""
+
+msgctxt "#30364"
+msgid "Code Optimizations"
+msgstr ""
+
+msgctxt "#30365"
+msgid "Uses native code for supported VU1 transform and lighting batches, optimizes boot-image LZSS decoding, reduces the CPU cost of 90/120 FPS fighter pose interpolation, and batches rendering work. The game gives the GS a draw for every pass of every piece of a stage, some thousands a picture, and 560 more at every vertical blank to make the display from the picture in strips. The passes of a stage and the strips are given to the GS in an order it draws as far fewer: the same picture from a fraction of the draws, at every FPS Unlock setting. Restart content to take effect."
+msgstr ""
 
 #~ msgctxt "#30005"
 #~ msgid "System > BIOS"
@@ -1009,6 +1185,10 @@ msgstr "Порт 2 > Вибрация"
 #~ msgctxt "#30057"
 #~ msgid "Video > No interlacing hint (Restart)"
 #~ msgstr "Видео > Подсказка без чересстрочности (перезапуск)"
+
+#~ msgctxt "#30058"
+#~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
+#~ msgstr "Если включено, будет искать во внутренней базе данных патч для игры, чтобы преобразовать изображение в нечересстрочный, полнокадровый или прогрессивный видеосигнал, и/или комбинацию всего вышеперечисленного. Изображение будет более стабильным, а устранение чересстрочности можно отключить."
 
 #~ msgctxt "#30059"
 #~ msgid "Video > Texture Filtering"
@@ -1301,3 +1481,7 @@ msgstr "Порт 2 > Вибрация"
 #~ msgctxt "#30233"
 #~ msgid "Video > Disable Shader Cache (Restart)"
 #~ msgstr "Видео > Отключить кэш шейдеров (перезапуск)"
+
+#~ msgctxt "#30255"
+#~ msgid "No Interlacing Hint (Restart)"
+#~ msgstr "Подсказка об отсутствии чересстрочности (перезапуск)"
