@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.lrps2\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-01-19 19:31i\n"
-"PO-Revision-Date: 2026-12-07 11:10+0000\n"
+"PO-Revision-Date: 2026-12-15 11:54+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-lrps2/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sony - PlayStation 2 (LRPS2)"
@@ -44,11 +44,11 @@ msgstr "Mostra le opzioni di sistema."
 
 msgctxt "#30005"
 msgid "System > BIOS"
-msgstr ""
+msgstr "Sistema > BIOS"
 
 msgctxt "#30006"
 msgid "System > Fast Boot (Restart)"
-msgstr ""
+msgstr "Sistema > Avvio rapido (riavvio richiesto)"
 
 msgctxt "#30007"
 msgid "Skips BIOS startup screen and boots straight to the game. Disable this if you want to access the PS2 system settings or access the Memory Card manager."
@@ -56,7 +56,7 @@ msgstr "Salta la schermata di avvio del BIOS e avvia direttamente il gioco. Disa
 
 msgctxt "#30008"
 msgid "System > Fast CD/DVD Access (Restart)"
-msgstr ""
+msgstr "Sistema > Accesso rapido a CD/DVD (riavvio richiesto)"
 
 msgctxt "#30009"
 msgid "Fast CD/DVD access/seek times. A small handful of games will have compatibility problems with this enabled."
@@ -64,7 +64,7 @@ msgstr "Tempi di accesso/ricerca rapidi per CD/DVD. Un piccolo numero di giochi 
 
 msgctxt "#30010"
 msgid "System > Shared Memory Cards (Restart)"
-msgstr ""
+msgstr "Sistema > Memory card condivise (riavvio richiesto)"
 
 msgctxt "#30011"
 msgid "Use per-content or shared memory cards."
@@ -72,7 +72,7 @@ msgstr "Usa memory card per contenuto o condivise."
 
 msgctxt "#30012"
 msgid "System > Enable Cheats"
-msgstr ""
+msgstr "Sistema > Abilita i trucchi"
 
 msgctxt "#30013"
 msgid "Enable cheat files to be read from the 'cheats' directory in the system folder."
@@ -80,7 +80,7 @@ msgstr "Abilita la lettura dei file dei trucchi dalla cartella 'cheats' nella ca
 
 msgctxt "#30014"
 msgid "System > Language Unlock"
-msgstr ""
+msgstr "Sistema > Sblocco della lingua"
 
 msgctxt "#30015"
 msgid "If enabled, will look inside the internal database for language unlock options. Examples include: forcing an international Japanese version to English, unlocking more European languages, etc"
@@ -88,15 +88,15 @@ msgstr "Se abilitata, cerca nel database interno le opzioni di sblocco della lin
 
 msgctxt "#30016"
 msgid "System > HDD (DEV9)"
-msgstr ""
+msgstr "Sistema > HDD (DEV9)"
 
 msgctxt "#30017"
 msgid "Emulate the SPEED expansion's ATA hard drive. The image lives at 'pcsx2/DEV9hdd.raw' in the frontend system directory and is created on first use at the configured size."
-msgstr ""
+msgstr "Emula il disco rigido ATA dell'espansione SPEED. L'immagine si trova in 'pcsx2/DEV9hdd.raw' nella cartella di sistema del frontend e viene creata al primo utilizzo con la dimensione configurata."
 
 msgctxt "#30018"
 msgid "System > HDD Size"
-msgstr ""
+msgstr "Sistema > Dimensione HDD"
 
 msgctxt "#30019"
 msgid "Capacity used when a new HDD image is created. An existing image keeps the size it was created with."
@@ -104,7 +104,7 @@ msgstr "Capacità usata quando viene creata una nuova immagine HDD. Un'immagine 
 
 msgctxt "#30020"
 msgid "System > Ethernet (DEV9)"
-msgstr ""
+msgstr "Sistema > Ethernet (DEV9)"
 
 msgctxt "#30021"
 msgid "Emulate the SPEED expansion's ethernet adapter through the Sockets backend: a userspace TCP/UDP stack with an internal DHCP server, needing no host network configuration or privileges."
@@ -120,7 +120,7 @@ msgstr "Mostra le opzioni video."
 
 msgctxt "#30024"
 msgid "Video > Renderer"
-msgstr ""
+msgstr "Video > Renderer"
 
 msgctxt "#30025"
 msgid "OpenGL"
@@ -144,31 +144,31 @@ msgstr "Software (SW)"
 
 msgctxt "#30030"
 msgid "Video > Internal Resolution (Restart)"
-msgstr ""
+msgstr "Video > Risoluzione interna (riavvio richiesto)"
 
 msgctxt "#30031"
 msgid "Video > paraLLEl super sampling"
-msgstr ""
+msgstr "Video > Supercampionamento di paraLLEl"
 
 msgctxt "#30032"
 msgid "Apply supersampled anti-aliasing (SSAA). Unlike straight upscaling, supersampling retains a coherent visual look where 3D elements have similar resolution as UI elements. For high-res scanout upscaling to work, you need at least '4x SSAA ordered' (or higher). Setting this to 'Native' disables super sampling."
-msgstr ""
+msgstr "Applica l'anti-aliasing con supercampionamento (SSAA). A differenza del semplice upscaling, il supercampionamento mantiene un aspetto visivo coerente in cui gli elementi 3D hanno una risoluzione simile a quella degli elementi dell'interfaccia. Perché lo scanout ad alta risoluzione funzioni serve almeno '4x SSAA ordinato' (o superiore). Impostandolo su 'Nativa' il supercampionamento viene disabilitato."
 
 msgctxt "#30033"
 msgid "Video > paraLLEl experimental High-res scanout"
-msgstr ""
+msgstr "Video > Scanout ad alta risoluzione sperimentale di paraLLEl"
 
 msgctxt "#30034"
 msgid "Allows upscaling with paraLLEl. Doesn't work with every game, some might require patches on top. Requires Supersampling to be set to at least 4x SSAA ordered or higher for it to work."
-msgstr ""
+msgstr "Consente l'upscaling con paraLLEl. Non funziona con ogni gioco, alcuni potrebbero richiedere patch aggiuntive. Per funzionare richiede che il supercampionamento sia impostato ad almeno 4x SSAA ordinato o superiore."
 
 msgctxt "#30035"
 msgid "Video > paraLLEl experimental SSAA texture"
-msgstr ""
+msgstr "Video > Texture SSAA sperimentale di paraLLEl"
 
 msgctxt "#30037"
 msgid "Video > paraLLEl experimental sharp backbuffer"
-msgstr ""
+msgstr "Video > Backbuffer nitido sperimentale di paraLLEl"
 
 msgctxt "#30038"
 msgid "Attempts to workaround games that add extra blit passes before scanning out. May lead to better image quality in certain games which do this."
@@ -176,7 +176,7 @@ msgstr "Tenta di aggirare i giochi che aggiungono passaggi di blit extra prima d
 
 msgctxt "#30039"
 msgid "Video > Force Texture LOD0"
-msgstr ""
+msgstr "Video > Forza LOD0 delle texture"
 
 msgctxt "#30040"
 msgid "Disable this for traditional hardware mipmapping. Enabling this will bypass mipmapping and always use texture LOD0 instead. The result is better image quality. Only a small handful of games have graphics rendering issues with this enabled."
@@ -184,7 +184,7 @@ msgstr "Disabilitalo per il mipmapping hardware tradizionale. Abilitandolo si ag
 
 msgctxt "#30041"
 msgid "Video > Deinterlacing"
-msgstr ""
+msgstr "Video > Deinterlacciamento"
 
 msgctxt "#30042"
 msgid "Select a deinterlacing method. Use 'Automatic' if unsure what to pick."
@@ -228,11 +228,11 @@ msgstr "BFF adattivo"
 
 msgctxt "#30052"
 msgid "Video > Hardware Download Mode"
-msgstr ""
+msgstr "Video > Modalità di download hardware"
 
 msgctxt "#30053"
 msgid "Controls how the GS reads rendered data back to the CPU (e.g. memory-card save images). 'Accurate' is the safest and matches hardware, but forces a CPU/GPU synchronization on every readback, which can sharply reduce the frame rate on screens that read back often (some save/load and stage-select menus) - this is especially severe with the paraLLEl-GS renderer. 'Unsynchronized' avoids that stall and is much faster, at the risk of incorrect results in the rare games that read back GPU-rendered content. 'Disable Readbacks' and 'Disabled' trade more accuracy for speed."
-msgstr "Controlla come la GS rilegge i dati renderizzati verso la CPU (ad es. le immagini dei salvataggi su memory card). 'Accurato' è il più sicuro e corrisponde all'hardware, ma forza una sincronizzazione CPU/GPU a ogni rilettura, il che può ridurre drasticamente il frame rate nelle schermate che rileggono spesso (alcuni menu di salvataggio/caricamento e di selezione dei livelli): è particolarmente grave con il renderer paraLLEl-GS. 'Non sincronizzato' evita quello stallo ed è molto più veloce, con il rischio di risultati errati nei rari giochi che rileggono contenuti renderizzati dalla GPU. 'Disabilita le riletture' e 'Disabilitato' scambiano ancora più accuratezza con velocità."
+msgstr "Controlla come la GS rilegge i dati renderizzati verso la CPU (ad es. le immagini dei salvataggi su memory card). 'Accurato' è il più sicuro e corrisponde all'hardware, ma forza una sincronizzazione CPU/GPU a ogni rilettura, il che può ridurre drasticamente la frequenza dei fotogrammi nelle schermate che rileggono spesso (alcuni menu di salvataggio/caricamento e di selezione dei livelli): è particolarmente grave con il renderer paraLLEl-GS. 'Non sincronizzato' evita quello stallo ed è molto più veloce, con il rischio di risultati errati nei rari giochi che rileggono contenuti renderizzati dalla GPU. 'Disabilita le riletture' e 'Disabilitato' scambiano ancora più accuratezza con velocità."
 
 msgctxt "#30054"
 msgid "Accurate"
@@ -248,15 +248,15 @@ msgstr "Non sincronizzato"
 
 msgctxt "#30057"
 msgid "Video > No interlacing hint (Restart)"
-msgstr ""
+msgstr "Video > Suggerimento senza interlacciamento (riavvio richiesto)"
 
 msgctxt "#30059"
 msgid "Video > Texture Filtering"
-msgstr ""
+msgstr "Video > Filtro texture"
 
 msgctxt "#30060"
 msgid "Video > Trilinear Filtering"
-msgstr ""
+msgstr "Video > Filtraggio trilineare"
 
 msgctxt "#30061"
 msgid "Trilinear (PS2)"
@@ -268,7 +268,7 @@ msgstr "Trilineare (forzato)"
 
 msgctxt "#30063"
 msgid "Video > Anisotropic Filtering"
-msgstr ""
+msgstr "Video > Filtro anisotropico"
 
 msgctxt "#30064"
 msgid "2x"
@@ -288,7 +288,7 @@ msgstr "16x"
 
 msgctxt "#30068"
 msgid "Video > Dithering"
-msgstr ""
+msgstr "Video > Dithering"
 
 msgctxt "#30069"
 msgid "Scaled"
@@ -304,11 +304,11 @@ msgstr "Forza 32 bit"
 
 msgctxt "#30072"
 msgid "Video > Blending Accuracy"
-msgstr ""
+msgstr "Video > Accuratezza del blending"
 
 msgctxt "#30073"
 msgid "Video > Widescreen hint (Restart)"
-msgstr ""
+msgstr "Video > Suggerimento widescreen (riavvio richiesto)"
 
 msgctxt "#30074"
 msgid "Applies a widescreen patch if a patch for the game can be found inside the internal database."
@@ -332,7 +332,7 @@ msgstr "abilitato (32:9)"
 
 msgctxt "#30079"
 msgid "Video > PCRTC Anti-Blur"
-msgstr ""
+msgstr "Video > Anti-sfocatura PCRTC"
 
 msgctxt "#30080"
 msgid "Disable this for the most accurate output image. Enabling this will attempt to deblur the image. Most noticeable on software renderer and paraLLEl."
@@ -340,15 +340,15 @@ msgstr "Disabilitalo per ottenere l'immagine in uscita più accurata. Abilitando
 
 msgctxt "#30081"
 msgid "Video > PCRTC Screen Offsets"
-msgstr ""
+msgstr "Video > Offset dello schermo PCRTC"
 
 msgctxt "#30082"
 msgid "Video > Disable Interlace Offset"
-msgstr ""
+msgstr "Video > Disabilita l'offset dell'interlacciamento"
 
 msgctxt "#30083"
 msgid "Video > Auto Flush (Software)"
-msgstr ""
+msgstr "Video > Svuotamento automatico (software)"
 
 msgctxt "#30084"
 msgid "Emulation"
@@ -360,23 +360,23 @@ msgstr "Mostra le opzioni di emulazione."
 
 msgctxt "#30086"
 msgid "Emulation > VU Accurate Add/Sub"
-msgstr ""
+msgstr "Emulazione > Somma/sottrazione VU accurata"
 
 msgctxt "#30087"
 msgid "Model the VU adder's exponent-distance truncation. This is the correctness fix that replaced the old VuAddSub gamefix, so Tri-Ace games (Star Ocean 3, Radiata Stories, Valkyrie Profile 2) need it on. Costs speed on VU-heavy games."
-msgstr ""
+msgstr "Modella il troncamento per distanza degli esponenti dell'addizionatore VU. È la correzione di accuratezza che ha sostituito il vecchio gamefix VuAddSub, quindi i giochi Tri-Ace (Star Ocean 3, Radiata Stories, Valkyrie Profile 2) la richiedono attiva. Costa velocità nei giochi che usano molto la VU."
 
 msgctxt "#30088"
 msgid "Emulation > EE Accurate FPU Arithmetic"
-msgstr ""
+msgstr "Emulazione > Aritmetica FPU EE accurata"
 
 msgctxt "#30089"
 msgid "Run EE FPU add, sub, mul and the fused chains through the extended-range double pipeline: exact add/sub against the hardware model, near-exact multiplies, and correct handling of the huge values the PS2 allows. Some speed cost."
-msgstr ""
+msgstr "Esegue somma, sottrazione, moltiplicazione e le catene fuse della FPU EE attraverso la pipeline double a intervallo esteso: somma/sottrazione esatte rispetto al modello hardware, moltiplicazioni quasi esatte e corretta gestione degli enormi valori che la PS2 consente. Ha un certo costo in velocità."
 
 msgctxt "#30090"
 msgid "Emulation > VU Exact Multiply"
-msgstr ""
+msgstr "Emulazione > Moltiplicazione VU esatta"
 
 msgctxt "#30091"
 msgid "Bit-exact hardware model of the VU multiplier. Real game data trips the full model on most multiplies - zeros, ones and quantized values dominate - so expect a real speed cost on VU-heavy games."
@@ -384,15 +384,15 @@ msgstr "Modello hardware bit-exact del moltiplicatore VU. I dati reali dei gioch
 
 msgctxt "#30092"
 msgid "Emulation > VU Exact Divide"
-msgstr ""
+msgstr "Emulazione > Divisione VU esatta"
 
 msgctxt "#30093"
 msgid "Bit-exact hardware model of the VU divider. Real game data trips the full model on most divides - zeros, ones and quantized values dominate - so expect a real speed cost on VU-heavy games."
-msgstr ""
+msgstr "Modello hardware bit-exact del divisore VU. I dati reali dei giochi attivano il modello completo nella maggior parte delle divisioni (dominano zeri, uno e valori quantizzati), quindi aspettati un costo reale in velocità nei giochi che usano molto la VU."
 
 msgctxt "#30094"
 msgid "Emulation > EE FPU Soft Float (Recompiler)"
-msgstr ""
+msgstr "Emulazione > FPU EE soft float (ricompilatore)"
 
 msgctxt "#30095"
 msgid "Route recompiled EE FPU arithmetic through the bit-exact software FPU. Interpreted FPU code is always bit-exact; this extends it to the recompiler at some speed cost. Fixes games whose logic depends on exact console FPU results."
@@ -400,11 +400,11 @@ msgstr "Instrada l'aritmetica FPU EE ricompilata attraverso la FPU software esat
 
 msgctxt "#30096"
 msgid "Emulation > EE Cycle Rate"
-msgstr ""
+msgstr "Emulazione > Frequenza dei cicli EE"
 
 msgctxt "#30097"
 msgid "Emulation > MTVU (Multi-Threaded VU1) (Restart)"
-msgstr ""
+msgstr "Emulazione > MTVU (VU1 multi-thread) (riavvio richiesto)"
 
 msgctxt "#30098"
 msgid "Runs VU1 on its own thread. Large speedup on multi-core CPUs; a small number of games hang with it. The default matches the platform default (on arm64, MTVU is on whenever the native VU1 recompiler drives VU1)."
@@ -412,7 +412,7 @@ msgstr "Esegue la VU1 su un proprio thread. Grande aumento di velocità sulle CP
 
 msgctxt "#30099"
 msgid "Emulation > Instant VU1 (Restart)"
-msgstr ""
+msgstr "Emulazione > VU1 istantaneo (riavvio richiesto)"
 
 msgctxt "#30100"
 msgid "Runs VU1 to completion immediately (ignored while MTVU is enabled). Usually a speedup."
@@ -420,7 +420,7 @@ msgstr "Esegue subito la VU1 fino al completamento (ignorato mentre MTVU è abil
 
 msgctxt "#30101"
 msgid "Emulation > EE Cycle Skipping"
-msgstr ""
+msgstr "Emulazione > Salto dei cicli EE"
 
 msgctxt "#30102"
 msgid "Mild Underclock"
@@ -436,7 +436,7 @@ msgstr "Underclock massimo"
 
 msgctxt "#30105"
 msgid "Emulation > Game Enhancements hint (Restart)"
-msgstr ""
+msgstr "Emulazione > Suggerimento miglioramenti del gioco (riavvio richiesto)"
 
 msgctxt "#30106"
 msgid "Applies game-specific enhancements if patches for the game can be found inside the internal database. Examples of enhancements: LOD [Level of Detail] enhancements, better draw distance, ability to skip FMVs, etc."
@@ -444,11 +444,11 @@ msgstr "Applica miglioramenti specifici per il gioco se nel database interno ven
 
 msgctxt "#30107"
 msgid "Emulation > Uncapped Framerate hint (Restart)"
-msgstr ""
+msgstr "Emulazione > Suggerimento framerate senza limite (riavvio richiesto)"
 
 msgctxt "#30108"
 msgid "Uncaps the framerate if a patch for the game can be found inside the internal database. This can turn a 30fps game into 60fps locked, or stabilize the framerate. You might have to increase EE Cycle Rate in combination with this for a stable locked framerate. 60fps PAL-to-NTSC does what it says if it can find a patch, otherwise it will just try to use the default uncapped framerate patch (50fps for PAL, 60fps for NTSC)"
-msgstr "Rimuove il limite del framerate se nel database interno si trova una patch per il gioco. Questo può trasformare un gioco a 30fps in uno bloccato a 60fps, oppure stabilizzare il framerate. Per ottenere un framerate bloccato stabile potresti dover aumentare la frequenza dei cicli EE insieme a questa opzione. '60fps PAL-to-NTSC' fa ciò che dice se trova una patch, altrimenti proverà a usare la patch predefinita per il framerate senza limite (50fps per PAL, 60fps per NTSC)"
+msgstr "Rimuove il limite della frequenza dei fotogrammi se nel database interno si trova una patch per il gioco. Questo può trasformare un gioco a 30fps in uno bloccato a 60fps, oppure stabilizzare la frequenza dei fotogrammi. Per ottenere una frequenza bloccata stabile potresti dover aumentare la frequenza dei cicli EE insieme a questa opzione. '60fps PAL-to-NTSC' fa ciò che dice se trova una patch, altrimenti proverà a usare la patch predefinita per la frequenza dei fotogrammi senza limite (50fps per PAL, 60fps per NTSC)"
 
 msgctxt "#30109"
 msgid "60fps PAL-to-NTSC"
@@ -464,15 +464,15 @@ msgstr "Mostra le correzioni manuali del renderer hardware."
 
 msgctxt "#30112"
 msgid "HW Hacks > Enable Manual Hardware Renderer Fixes (Not Recommended)"
-msgstr ""
+msgstr "Hack HW > Abilita le correzioni manuali del renderer hardware (non consigliato)"
 
 msgctxt "#30113"
 msgid "This will disable automatic settings from the database. Unless you know what you are doing it is NOT RECOMMENDED to turn this ON."
-msgstr "Disabiliterà le impostazioni automatiche dal database. A meno che tu non sappia cosa stai facendo, NON è CONSIGLIATO attivarla."
+msgstr "Disabiliterà le impostazioni automatiche dal database. A meno che tu non sappia cosa stai facendo, NON È CONSIGLIATO attivarla."
 
 msgctxt "#30114"
 msgid "HW Hacks > CPU Sprite Render Size"
-msgstr ""
+msgstr "Hack HW > Dimensione di rendering degli sprite della CPU"
 
 msgctxt "#30115"
 msgid "disabled"
@@ -520,11 +520,11 @@ msgstr "10 (larghezza massima 640)"
 
 msgctxt "#30126"
 msgid "HW Hacks > CPU Sprite Render Level"
-msgstr ""
+msgstr "Hack HW > Livello di rendering degli sprite della CPU"
 
 msgctxt "#30127"
 msgid "HW Hacks > Software CLUT Render"
-msgstr ""
+msgstr "Hack HW > Rendering CLUT software"
 
 msgctxt "#30128"
 msgid "Normal"
@@ -536,19 +536,19 @@ msgstr "Aggressivo"
 
 msgctxt "#30133"
 msgid "HW Hacks > Auto Flush"
-msgstr ""
+msgstr "Hack HW > Svuotamento automatico"
 
 msgctxt "#30134"
 msgid "Sprites Only"
-msgstr ""
+msgstr "Solo sprite"
 
 msgctxt "#30135"
 msgid "All Primitives"
-msgstr ""
+msgstr "Tutte le primitive"
 
 msgctxt "#30136"
 msgid "HW Hacks > Texture Inside RT"
-msgstr ""
+msgstr "Hack HW > Texture dentro RT"
 
 msgctxt "#30137"
 msgid "Inside Target"
@@ -560,27 +560,27 @@ msgstr "Unisci bersagli"
 
 msgctxt "#30139"
 msgid "HW Hacks > Disabled Depth Conversion"
-msgstr ""
+msgstr "Hack HW > Conversione della profondità disabilitata"
 
 msgctxt "#30140"
 msgid "HW Hacks > Framebuffer Conversion"
-msgstr ""
+msgstr "Hack HW > Conversione del framebuffer"
 
 msgctxt "#30141"
 msgid "HW Hacks > Disable Partial Source Invalidation"
-msgstr ""
+msgstr "Hack HW > Disabilita l'invalidazione parziale della sorgente"
 
 msgctxt "#30142"
 msgid "HW Hacks > GPU Palette Conversion"
-msgstr ""
+msgstr "Hack HW > Conversione della palette GPU"
 
 msgctxt "#30143"
 msgid "HW Hacks > Preload Frame Data"
-msgstr ""
+msgstr "Hack HW > Precarica i dati dei fotogrammi"
 
 msgctxt "#30144"
 msgid "HW Hacks > Half Pixel Offset"
-msgstr ""
+msgstr "Hack HW > Offset di mezzo pixel"
 
 msgctxt "#30145"
 msgid "Normal (Vertex)"
@@ -600,7 +600,7 @@ msgstr "Allinea al nativo"
 
 msgctxt "#30150"
 msgid "HW Hacks > Round Sprite"
-msgstr ""
+msgstr "Hack HW > Sprite arrotondato"
 
 msgctxt "#30151"
 msgid "Half"
@@ -612,19 +612,19 @@ msgstr "Completo"
 
 msgctxt "#30153"
 msgid "HW Hacks > Align Sprite"
-msgstr ""
+msgstr "Hack HW > Allinea sprite"
 
 msgctxt "#30154"
 msgid "HW Hacks > Merge Sprite"
-msgstr ""
+msgstr "Hack HW > Unisci sprite"
 
 msgctxt "#30155"
 msgid "HW Hacks > Unscaled Palette Texture Draws"
-msgstr ""
+msgstr "Hack HW > Disegni non scalati delle texture a palette"
 
 msgctxt "#30156"
 msgid "HW Hacks > Force Even Sprite Position"
-msgstr ""
+msgstr "Hack HW > Forza posizione pari degli sprite"
 
 msgctxt "#30157"
 msgid "Input"
@@ -636,19 +636,19 @@ msgstr "Mostra le opzioni di input."
 
 msgctxt "#30159"
 msgid "Input > Port 1 > Analog Deadzone"
-msgstr ""
+msgstr "Input > Porta 1 > Zona morta analogica"
 
 msgctxt "#30160"
 msgid "Input > Port 1 > Trigger Deadzone"
-msgstr ""
+msgstr "Input > Porta 1 > Zona morta dei grilletti"
 
 msgctxt "#30161"
 msgid "Input > Port 1 > Analog Sensitivity"
-msgstr ""
+msgstr "Input > Porta 1 > Sensibilità analogica"
 
 msgctxt "#30162"
 msgid "Input > Port 1 > Invert Left Analog Axis"
-msgstr ""
+msgstr "Input > Porta 1 > Inverti l'asse analogico sinistro"
 
 msgctxt "#30163"
 msgid "Left/Right"
@@ -664,19 +664,19 @@ msgstr "Su/giù e sinistra/destra"
 
 msgctxt "#30166"
 msgid "Input > Port 1 > Invert Right Analog Axis"
-msgstr ""
+msgstr "Input > Porta 1 > Inverti l'asse analogico destro"
 
 msgctxt "#30167"
 msgid "Input > Port 1 > Start in Analog Mode"
-msgstr ""
+msgstr "Input > Porta 1 > Avvia in modalità analogica"
 
 msgctxt "#30168"
 msgid "Start the controller in analog mode rather than digital. Some games (e.g. Ridge Racer V) boot the pad in digital and normally require pressing the controller's ANALOG button to enable the sticks; enable this to get analog controls from the start. Games that lock the controller mode are unaffected."
-msgstr "Avvia il controller in modalità analogica invece che digitale. Alcuni giochi (ad es. Ridge Racer V) avviano il pad in digitale e normalmente richiedono di premere il pulsante ANALOG del controller per abilitare gli stick; abilita questa opzione per avere i controlli analogici fin dall'inizio. I giochi che bloccano la modalità del controller non sono interessati."
+msgstr "Avvia il controller in modalità analogica invece che digitale. Alcuni giochi (ad es. Ridge Racer V) avviano il pad in digitale e normalmente richiedono di premere il pulsante ANALOG del controller per abilitare le levette; abilita questa opzione per avere i controlli analogici fin dall'inizio. I giochi che bloccano la modalità del controller non sono interessati."
 
 msgctxt "#30169"
 msgid "Input > Port 1 > Rumble"
-msgstr ""
+msgstr "Input > Porta 1 > Vibrazione"
 
 msgctxt "#30170"
 msgid "5%"
@@ -760,31 +760,31 @@ msgstr "100%"
 
 msgctxt "#30190"
 msgid "Input > Port 2 > Analog Deadzone"
-msgstr ""
+msgstr "Input > Porta 2 > Zona morta analogica"
 
 msgctxt "#30191"
 msgid "Input > Port 2 > Trigger Deadzone"
-msgstr ""
+msgstr "Input > Porta 2 > Zona morta dei grilletti"
 
 msgctxt "#30192"
 msgid "Input > Port 2 > Analog Sensitivity"
-msgstr ""
+msgstr "Input > Porta 2 > Sensibilità analogica"
 
 msgctxt "#30193"
 msgid "Input > Port 2 > Invert Left Analog Axis"
-msgstr ""
+msgstr "Input > Porta 2 > Inverti l'asse analogico sinistro"
 
 msgctxt "#30194"
 msgid "Input > Port 2 > Invert Right Analog Axis"
-msgstr ""
+msgstr "Input > Porta 2 > Inverti l'asse analogico destro"
 
 msgctxt "#30195"
 msgid "Input > Port 2 > Start in Analog Mode"
-msgstr ""
+msgstr "Input > Porta 2 > Avvia in modalità analogica"
 
 msgctxt "#30196"
 msgid "Input > Port 2 > Rumble"
-msgstr ""
+msgstr "Input > Porta 2 > Vibrazione"
 
 msgctxt "#30199"
 msgid "enabled (2x)"
@@ -812,7 +812,7 @@ msgstr "Modello hardware bit-exact del divisore VU (DIV, SQRT, RSQRT)."
 
 msgctxt "#30205"
 msgid "Emulation > VU0 Soft Float (Micro Programs)"
-msgstr ""
+msgstr "Emulazione > Soft float VU0 (micro programmi)"
 
 msgctxt "#30206"
 msgid "Run VU0 micro programs on the bit-exact interpreter, whose float ops compute through the console-exact software model, instead of the SSE recompiler. Macro-mode COP2 code is not covered by this option. Costly; enable per game when exact VU0 results matter."
@@ -820,7 +820,7 @@ msgstr "Esegue i micro programmi VU0 sull'interprete esatto bit per bit, le cui 
 
 msgctxt "#30207"
 msgid "Emulation > VU1 Soft Float"
-msgstr ""
+msgstr "Emulazione > Soft float VU1"
 
 msgctxt "#30208"
 msgid "Run VU1 on the bit-exact interpreter, whose float ops compute through the console-exact software model, instead of the SSE recompiler. Fixes games whose rendering depends on exact console VU results. Significantly costly and scales with scene complexity; enable per game only when required."
@@ -828,7 +828,7 @@ msgstr "Esegue la VU1 sull'interprete esatto bit per bit, le cui operazioni floa
 
 msgctxt "#30209"
 msgid "Emulation > EE CPU Provider (Restart)"
-msgstr ""
+msgstr "Emulazione > Provider CPU EE (riavvio richiesto)"
 
 msgctxt "#30210"
 msgid "Selects what executes Emotion Engine code. Recompiler is the normal choice. Interpreter runs the EE in plain C: far too slow for play, but it takes the EE recompiler out of the picture entirely, so a hang that survives it is not a codegen bug. Selecting Interpreter also disables Fastmem, which only applies to the recompiler."
@@ -836,7 +836,7 @@ msgstr "Seleziona ciò che esegue il codice dell'Emotion Engine. Il ricompilator
 
 msgctxt "#30211"
 msgid "Emulation > Fastmem (Restart)"
-msgstr ""
+msgstr "Emulazione > Fastmem (riavvio richiesto)"
 
 msgctxt "#30212"
 msgid "Backs guest memory accesses with a direct 4GB mapping and patches out the ones that fault. Disable to route every access through the software memory handlers - slower, but takes the fastmem fault/backpatch machinery out of the picture entirely, which is useful when hunting a hang."
@@ -848,7 +848,7 @@ msgstr "Disegna a un multiplo della risoluzione della PS2. I renderer software d
 
 msgctxt "#30214"
 msgid "Video > Native Scaling"
-msgstr ""
+msgstr "Video > Scalatura nativa"
 
 msgctxt "#30215"
 msgid "Render the buffers a game draws at a fraction of its frame, such as a bloom or blur pass, at native resolution instead of the internal resolution. Keeps a blur's radius and position as on the console, at the cost of the resolution of the blurred picture; 'Aggressive' also applies to the draws that scale those buffers back up. 'Automatic' uses the game database's setting for the game, or 'Normal' where it has none. Any other value is used regardless of the database and of 'Enable HW Hacks'."
@@ -876,7 +876,7 @@ msgstr "Restituisce texture a risoluzione più alta. Con il supercampionamento a
 
 msgctxt "#30221"
 msgid "Video > Software Renderer Extra Threads"
-msgstr ""
+msgstr "Video > Thread aggiuntivi del renderer software"
 
 msgctxt "#30222"
 msgid "Number of extra worker threads the software renderer rasterizes with, on top of the GS thread itself. 0 rasterizes on the GS thread alone (lowest latency, best on 2-4 core CPUs). More threads help scenes with many alpha effects on CPUs with spare cores. Only used by the software renderer."
@@ -884,7 +884,7 @@ msgstr "Numero di thread di lavoro aggiuntivi con cui il renderer software raste
 
 msgctxt "#30223"
 msgid "System > USB Camera (Restart)"
-msgstr ""
+msgstr "Sistema > Videocamera USB (riavvio richiesto)"
 
 msgctxt "#30224"
 msgid "Plugs a camera into a free USB port for EyeToy games. Pictures and sound come from the frontend's camera and microphone; where the frontend has none, on Linux, from the first webcam and its microphone."
@@ -900,7 +900,7 @@ msgstr "Konami Capture Eye"
 
 msgctxt "#30227"
 msgid "Video > VR"
-msgstr ""
+msgstr "Video > VR"
 
 msgctxt "#30228"
 msgid "Show the game in 3D, from the depth each frame was drawn with. 'Stereoscopic' sends a left and right eye for the frontend's 3D display, or for a screen in a VR headset. Needs a frontend that presents stereo views, and a hardware renderer on Vulkan or OpenGL; otherwise the picture is shown as it is."
@@ -908,7 +908,7 @@ msgstr "Mostra il gioco in 3D, a partire dalla profondità con cui è stato dise
 
 msgctxt "#30229"
 msgid "Off"
-msgstr "Disattivato"
+msgstr "Off"
 
 msgctxt "#30230"
 msgid "Stereoscopic"
@@ -916,7 +916,7 @@ msgstr "Stereoscopico"
 
 msgctxt "#30231"
 msgid "Video > VR Depth"
-msgstr ""
+msgstr "Video > Profondità VR"
 
 msgctxt "#30232"
 msgid "How deep the 3D picture is. Lower is easier on the eyes; higher pushes the far scenery further back."
@@ -924,7 +924,7 @@ msgstr "Quanto è profonda l'immagine 3D. Un valore più basso affatica meno gli
 
 msgctxt "#30233"
 msgid "Video > Disable Shader Cache (Restart)"
-msgstr ""
+msgstr "Video > Disabilita la cache degli shader (riavvio richiesto)"
 
 msgctxt "#30234"
 msgid "Compiles shaders at runtime instead of loading and saving them in system/pcsx2/cache. Slower to start and can stutter while new shaders compile. Rules out a stale or broken cache without deleting the folder by hand. Applies to the OpenGL, Vulkan, D3D11 and D3D12 renderers; paraLLEl-GS and the software renderers keep no shader cache. The GPU driver's own shader cache is not affected."
@@ -956,7 +956,7 @@ msgstr "HDD (DEV9)"
 
 msgctxt "#30241"
 msgid "Emulate the SPEED expansion's ATA hard drive. The image lives at 'pcsx2/DEV9hdd.raw' in the frontend system directory and is created on first use at the configured size. A 'DEV9hdd.chd' or 'DEV9hdd.vhd' there is used instead; a CHD is not written, its writes go to 'DEV9hdd.chd.overlay' beside it."
-msgstr "Emula il disco rigido ATA dell'espansione SPEED. L'immagine si trova in 'pcsx2/DEV9hdd.raw' nella cartella di sistema del frontend e viene creata al primo utilizzo con la dimensione configurata. Se lì è presente un 'DEV9hdd.CHD' o 'DEV9hdd.vhd', viene usato quello; un CHD non viene scritto: le scritture vanno in 'DEV9hdd.CHD.overlay' accanto ad esso."
+msgstr "Emula il disco rigido ATA dell'espansione SPEED. L'immagine si trova in 'pcsx2/DEV9hdd.raw' nella cartella di sistema del frontend e viene creata al primo utilizzo con la dimensione configurata. Se lì è presente un 'DEV9hdd.chd' o 'DEV9hdd.vhd', viene usato quello; un CHD non viene scritto: le scritture vanno in 'DEV9hdd.chd.overlay' accanto ad esso."
 
 msgctxt "#30242"
 msgid "HDD Size"
@@ -1108,7 +1108,7 @@ msgstr "Frequenza dei cicli EE"
 
 msgctxt "#30280"
 msgid "EE CPU Provider (Restart)"
-msgstr "Provider CPU EE (riavvio richiesto)"
+msgstr "Fornitore CPU EE (riavvio richiesto)"
 
 msgctxt "#30281"
 msgid "EE Cycle Skipping"
@@ -1268,187 +1268,187 @@ msgstr "Porta 2 > Vibrazione"
 
 msgctxt "#30320"
 msgid "System Memory"
-msgstr ""
+msgstr "Memoria di sistema"
 
 msgctxt "#30321"
 msgid "Select system memory size. TOOL mode provides 128MB EE RAM and 8MB IOP RAM. Restart content to apply changes."
-msgstr ""
+msgstr "Seleziona la dimensione della memoria di sistema. La modalità TOOL fornisce 128MB di RAM EE e 8MB di RAM IOP. Riavvia il contenuto per applicare le modifiche."
 
 msgctxt "#30322"
 msgid "HLE Emulation"
-msgstr ""
+msgstr "Emulazione HLE"
 
 msgctxt "#30323"
 msgid "Experimental host implementations of supported IOP module functions. Matches module versions and implementations; unsupported calls automatically use normal low-level emulation. Applies to all games and memory sizes. Restart content to apply changes."
-msgstr ""
+msgstr "Implementazioni host sperimentali delle funzioni supportate dei moduli IOP. Corrisponde a versioni e implementazioni dei moduli; le chiamate non supportate usano automaticamente la normale emulazione a basso livello. Si applica a tutti i giochi e a tutte le dimensioni di memoria. Riavvia il contenuto per applicare le modifiche."
 
 msgctxt "#30324"
 msgid "On"
-msgstr ""
+msgstr "On"
 
 msgctxt "#30325"
 msgid "Display Output Hint (Restart)"
-msgstr ""
+msgstr "Suggerimento uscita video (riavvio richiesto)"
 
 msgctxt "#30326"
 msgid "Requests original output, cable progressive scan or VESA output where supported by the game patch. Tekken Display Enhancements AUTO follows this selection. Other game patches use their supported non-interlaced mode. Restart content to apply changes."
-msgstr ""
+msgstr "Richiede l'uscita originale, la scansione progressiva via cavo o l'uscita VESA, dove supportate dalla patch del gioco. Tekken Display Enhancements AUTO segue questa selezione. Le altre patch dei giochi usano la loro modalità non interlacciata supportata. Riavvia il contenuto per applicare le modifiche."
 
 msgctxt "#30327"
 msgid "Port 1 > Analog Button Combo"
-msgstr ""
+msgstr "Porta 1 > Combinazione pulsante analogico"
 
 msgctxt "#30328"
 msgid "Pressing these buttons together presses the controller's ANALOG button, switching between digital and analog. For games that turn analog off at boot (e.g. Ridge Racer V) and then wait for the ANALOG button. Games that lock the controller mode are unaffected."
-msgstr ""
+msgstr "Premere questi pulsanti insieme preme il pulsante ANALOG del controller, passando tra digitale e analogico. Per i giochi che disattivano l'analogico all'avvio (ad es. Ridge Racer V) e poi attendono il pulsante ANALOG. I giochi che bloccano la modalità del controller non sono interessati."
 
 msgctxt "#30329"
 msgid "L1 + R1 + Select"
-msgstr ""
+msgstr "L1 + R1 + Select"
 
 msgctxt "#30330"
 msgid "L1 + R1 + Start"
-msgstr ""
+msgstr "L1 + R1 + Start"
 
 msgctxt "#30331"
 msgid "L1 + R1 + L3 + R3"
-msgstr ""
+msgstr "L1 + R1 + L3 + R3"
 
 msgctxt "#30332"
 msgid "L3 + R3"
-msgstr ""
+msgstr "L3 + R3"
 
 msgctxt "#30333"
 msgid "Port 2 > Analog Button Combo"
-msgstr ""
+msgstr "Porta 2 > Combinazione pulsante analogico"
 
 msgctxt "#30334"
 msgid "Patch Manager"
-msgstr ""
+msgstr "Gestore patch"
 
 msgctxt "#30335"
 msgid "Built-in enhancement patches for the running game."
-msgstr ""
+msgstr "Patch di miglioramento integrate per il gioco in esecuzione."
 
 msgctxt "#30336"
 msgid "FPS Unlock"
-msgstr ""
+msgstr "Sblocco FPS"
 
 msgctxt "#30337"
 msgid "Runs the emulated display, and the race with it, at the chosen rate. The game's speed, its input cadence and what it times in frames stay as they are at its own 60. '60' is an exact 60 Hz display in place of the console's 59.94. At 90 and 120 the race and its replay run a tick for every picture and the EE Cycle Rate is raised to 180% and 300% where it is set lower; menus, loading and the attract demo keep their 60. Restart content to take effect."
-msgstr ""
+msgstr "Esegue lo schermo emulato, e la gara con esso, alla frequenza scelta. La velocità del gioco, la cadenza dell'input e ciò che viene temporizzato in fotogrammi restano quelli dei suoi 60. '60' è uno schermo esatto a 60 Hz al posto dei 59,94 della console. A 90 e 120 la gara e il suo replay eseguono un passo per ogni immagine e la frequenza dei cicli EE viene portata al 180% e al 300% dove è impostata più bassa; menu, caricamenti e demo di attrazione mantengono i loro 60. Riavvia il contenuto perché abbia effetto."
 
 msgctxt "#30338"
 msgid "OFF"
-msgstr ""
+msgstr "OFF"
 
 msgctxt "#30339"
 msgid "60fps"
-msgstr ""
+msgstr "60fps"
 
 msgctxt "#30340"
 msgid "90fps"
-msgstr ""
+msgstr "90fps"
 
 msgctxt "#30341"
 msgid "120fps"
-msgstr ""
+msgstr "120fps"
 
 msgctxt "#30342"
 msgid "Graphics Enhancements"
-msgstr ""
+msgstr "Miglioramenti grafici"
 
 msgctxt "#30343"
 msgid "Cars keep their detailed models four times as far and are drawn to twice the distance, and the course is drawn up to sixteen sections further ahead, so distant buildings appear sooner. Costs host performance. Restart content to take effect."
-msgstr ""
+msgstr "Le auto mantengono i loro modelli dettagliati a una distanza quattro volte maggiore e vengono disegnate fino al doppio della distanza, e il percorso viene disegnato fino a sedici sezioni più avanti, così gli edifici lontani compaiono prima. Pesa sulle prestazioni dell'host. Riavvia il contenuto perché abbia effetto."
 
 msgctxt "#30344"
 msgid "Interlaced Output (Restart)"
-msgstr ""
+msgstr "Uscita interlacciata (riavvio richiesto)"
 
 msgctxt "#30345"
 msgid "Off, the game shows the same 224 lines every vertical blank instead of two half-line-shifted fields, so the picture is stable and needs no deinterlacing; upscaling and super sampling then add the lines in between. With paraLLEl-GS super sampling, or a hardware renderer above native resolution, that takes in text and the HUD, which the game draws across two fields; otherwise the menus keep their two fields for it. Auto follows 'No Interlacing Hint'."
-msgstr ""
+msgstr "Se è OFF, il gioco mostra le stesse 224 righe a ogni vertical blank invece di due campi sfalsati di mezza riga, così l'immagine è stabile e non richiede deinterlacciamento; upscaling e supercampionamento aggiungono poi le righe intermedie. Con il supercampionamento di paraLLEl-GS, o con un renderer hardware sopra la risoluzione nativa, questo include testo e HUD, che il gioco disegna su due campi; altrimenti i menu mantengono i loro due campi. Auto segue 'Suggerimento senza interlacciamento'."
 
 msgctxt "#30346"
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 msgctxt "#30347"
 msgid "ON"
-msgstr ""
+msgstr "ON"
 
 msgctxt "#30348"
 msgid "Widescreen (Restart)"
-msgstr ""
+msgstr "Widescreen (riavvio richiesto)"
 
 msgctxt "#30349"
 msgid "The game's cameras show a wider view at the chosen aspect instead of a stretched 4:3 one; the intro fills the screen by its height, the race's HUD keeps its shape at the screen's edges, and the menus' text is stretched. Auto follows 'Widescreen hint'."
-msgstr ""
+msgstr "Le telecamere del gioco mostrano una vista più ampia alle proporzioni scelte invece di una 4:3 stirata; l'intro riempie lo schermo in altezza, l'HUD della gara mantiene la sua forma ai bordi dello schermo e il testo dei menu viene stirato. Auto segue 'Suggerimento widescreen'."
 
 msgctxt "#30350"
 msgid "16:9"
-msgstr ""
+msgstr "16:9"
 
 msgctxt "#30351"
 msgid "16:10"
-msgstr ""
+msgstr "16:10"
 
 msgctxt "#30352"
 msgid "21:9"
-msgstr ""
+msgstr "21:9"
 
 msgctxt "#30353"
 msgid "32:9"
-msgstr ""
+msgstr "32:9"
 
 msgctxt "#30354"
 msgid "Widens the 3D camera view while preserving vertical field of view. Supports the verified USA, European, Japanese and Korean executable revisions. HUD, menus and movies retain their original layout and stretch with the output aspect. Auto follows 'Widescreen hint'. Restart content to apply changes."
-msgstr ""
+msgstr "Allarga la vista della telecamera 3D preservando il campo visivo verticale. Supporta le revisioni degli eseguibili USA, europee, giapponesi e coreane verificate. HUD, menu e filmati mantengono il loro layout originale e si stirano con le proporzioni dell'uscita. Auto segue 'Suggerimento widescreen'. Riavvia il contenuto per applicare le modifiche."
 
 msgctxt "#30355"
 msgid "Runs the emulated display at the chosen rate. The fight is stepped sixty times a second at every rate, so its speed, its frame data and its input timing stay as the game has them. '60' is an exact 60 Hz display in place of the console's 59.94. At 90 and 120 combat pictures between two steps interpolate fighter joint rotations and positions while preserving the joint hierarchy; other scene data uses guarded interpolation. A picture shows the fight up to one step behind, and the EE Cycle Rate is raised to 300% where it is set lower. Restart content to take effect."
-msgstr ""
+msgstr "Esegue lo schermo emulato alla frequenza scelta. Il combattimento avanza sessanta volte al secondo a qualsiasi frequenza, quindi la sua velocità, i suoi frame data e la temporizzazione dell'input restano quelli del gioco. '60' è uno schermo esatto a 60 Hz al posto dei 59,94 della console. A 90 e 120, le immagini di combattimento tra due passi interpolano rotazioni e posizioni delle articolazioni dei lottatori preservando la gerarchia delle articolazioni; gli altri dati della scena usano un'interpolazione protetta. Un'immagine mostra il combattimento fino a un passo indietro e la frequenza dei cicli EE viene portata al 300% dove è impostata più bassa. Riavvia il contenuto perché abbia effetto."
 
 msgctxt "#30356"
 msgid "Display Enhancements"
-msgstr ""
+msgstr "Miglioramenti dello schermo"
 
 msgctxt "#30357"
 msgid "AUTO follows Display Output Hint at content load: Stock retains original output, Progressive (Cable) selects DTV 480p, and Progressive (VESA) selects VESA 640x480. Cable renders 720x480; VESA renders 640x480. Both use 8MB GS memory. AUTO (MAX) also increases depth precision; AUTO (MAX FX) adds 512x512 shadows. OFF retains the original display. Supports both verified USA revisions and both European revisions with Vulkan and paraLLEl-GS. Restart content to apply changes. Save states require the same display mode."
-msgstr ""
+msgstr "AUTO segue il Suggerimento uscita video al caricamento del contenuto: Stock mantiene l'uscita originale, Progressive (Cable) seleziona DTV 480p e Progressive (VESA) seleziona VESA 640x480. Cable renderizza 720x480; VESA renderizza 640x480. Entrambe usano 8MB di memoria GS. AUTO (MAX) aumenta anche la precisione della profondità; AUTO (MAX FX) aggiunge ombre 512x512. OFF mantiene lo schermo originale. Supporta le due revisioni USA e le due revisioni europee verificate con Vulkan e paraLLEl-GS. Riavvia il contenuto per applicare le modifiche. Gli stati di salvataggio richiedono la stessa modalità di visualizzazione."
 
 msgctxt "#30358"
 msgid "AUTO (MAX)"
-msgstr ""
+msgstr "AUTO (MAX)"
 
 msgctxt "#30359"
 msgid "AUTO (MAX FX)"
-msgstr ""
+msgstr "AUTO (MAX FX)"
 
 msgctxt "#30360"
 msgid "Expansion RAM Enhancements"
-msgstr ""
+msgstr "Miglioramenti RAM di espansione"
 
 msgctxt "#30361"
 msgid "Auto uses a 64MB cache of fighter, stage and other EE-loaded data sectors in expanded EE RAM when System Memory is 128MB + 8MB IOP (TOOL). Sectors read before can be served without optical seeks; first reads keep the normal drive path. Supports verified USA, European, Japanese v3 and Korean executables. Restart content to apply changes. Save states require the same expansion setting."
-msgstr ""
+msgstr "Auto usa una cache da 64MB dei settori di dati di lottatori, scenari e altri dati caricati dall'EE nella RAM EE espansa quando la memoria di sistema è 128MB + 8MB IOP (TOOL). I settori già letti possono essere serviti senza ricerche ottiche; le prime letture seguono il normale percorso dell'unità. Supporta gli eseguibili USA, europei, giapponesi v3 e coreani verificati. Riavvia il contenuto per applicare le modifiche. Gli stati di salvataggio richiedono la stessa impostazione di espansione."
 
 msgctxt "#30362"
 msgid "Fast I/O"
-msgstr ""
+msgstr "I/O rapido"
 
 msgctxt "#30363"
 msgid "Auto follows Fast CD/DVD Access and increases large file-read blocks from 256KB to 288KB. With TOOL memory and Expansion RAM Enhancements active, supported IOP modules can use dedicated 512KB file buffers. Audio-stream buffering is unchanged. Supports verified USA, European and Japanese v3 executables. Restart content to apply changes."
-msgstr ""
+msgstr "Auto segue Accesso rapido a CD/DVD e aumenta i blocchi di lettura di file grandi da 256KB a 288KB. Con la memoria TOOL e i Miglioramenti RAM di espansione attivi, i moduli IOP supportati possono usare buffer di file dedicati da 512KB. Il buffering dei flussi audio resta invariato. Supporta gli eseguibili USA, europei e giapponesi v3 verificati. Riavvia il contenuto per applicare le modifiche."
 
 msgctxt "#30364"
 msgid "Code Optimizations"
-msgstr ""
+msgstr "Ottimizzazioni del codice"
 
 msgctxt "#30365"
 msgid "Uses native code for supported VU1 transform and lighting batches, optimizes boot-image LZSS decoding, reduces the CPU cost of 90/120 FPS fighter pose interpolation, and batches rendering work. The game gives the GS a draw for every pass of every piece of a stage, some thousands a picture, and 560 more at every vertical blank to make the display from the picture in strips. The passes of a stage and the strips are given to the GS in an order it draws as far fewer: the same picture from a fraction of the draws, at every FPS Unlock setting. Restart content to take effect."
-msgstr ""
+msgstr "Usa codice nativo per i batch di trasformazione e illuminazione VU1 supportati, ottimizza la decodifica LZSS dell'immagine di avvio, riduce il costo CPU dell'interpolazione delle pose dei lottatori a 90/120 FPS e raggruppa il lavoro di rendering. Il gioco dà alla GS un disegno per ogni passaggio di ogni pezzo di uno scenario, alcune migliaia a immagine, e altri 560 a ogni vertical blank per creare lo schermo dall'immagine a strisce. I passaggi di uno scenario e le strisce vengono dati alla GS in un ordine che la fa disegnare molto meno: la stessa immagine con una frazione dei disegni, a ogni impostazione di Sblocco FPS. Riavvia il contenuto perché abbia effetto."
 
 #~ msgctxt "#30058"
 #~ msgid "If enabled, will look in the internal database if a patch is available for the game to turn the image into either a non-interlaced, full frame, or progressive scan video signal, and/or a combination of all the above. Image will be more stable and Deinterlacing can be turned off."
